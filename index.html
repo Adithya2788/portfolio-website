@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Adithya A – B.Tech IT Student, Web & Game Developer, Design Lead at MuLearn. Seeking internship opportunities in technology." />
+  <meta name="keywords" content="Adithya A, IT student, web developer, game developer, portfolio, GEC Idukki, MuLearn, internship" />
+  <meta name="author" content="Adithya A" />
+  <meta property="og:title" content="Adithya A | IT Student & Developer" />
+  <meta property="og:description" content="Portfolio of Adithya A – B.Tech IT student passionate about building innovative applications." />
+  <meta property="og:type" content="website" />
+  <title>Adithya A | IT Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">A</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Home">Adithya<span>.</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#education" class="mobile-link">Education</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="hero-container">
+        <div class="hero-text">
+          <p class="hero-eyebrow reveal-up">B.Tech Information Technology · GEC Idukki</p>
+          <h1 class="hero-name reveal-up" style="--delay:0.1s">
+            Adithya<br /><em>A.</em>
+          </h1>
+          <p class="hero-tagline reveal-up" style="--delay:0.2s">
+            Building at the intersection of<br />
+            <span class="tagline-highlight">intelligence, design &amp; code.</span>
+          </p>
+          <div class="hero-actions reveal-up" style="--delay:0.3s">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-ghost">Let's Connect</a>
+          </div>
+          <div class="hero-socials reveal-up" style="--delay:0.4s">
+            <a href="https://www.linkedin.com/in/adithya-a-656b54306/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://github.com/Adithya2788" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <a href="mailto:adithyaambali17560@gmail.com" aria-label="Email Adithya" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="hero-card-frame">
+            <div class="hero-avatar-placeholder" aria-label="Adithya A">
+              <span>AA</span>
+            </div>
+            <div class="hero-badge badge-top">
+              <span class="badge-dot"></span>Open to Internships
+            </div>
+            <div class="hero-badge badge-bottom">
+              <span>CGPA</span><strong>8.53</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">01 / About</div>
+        <h2 id="about-heading" class="section-title reveal-up">Who I Am</h2>
+        <div class="about-grid">
+          <div class="about-text reveal-up">
+            <p class="about-lead">
+              I'm a second-year B.Tech IT student at Government Engineering College Idukki, driven by a genuine curiosity for how technology can reshape everyday experiences.
+            </p>
+            <p>
+              My journey spans web development, AI-augmented tools, and game development — each project a step toward building things that actually matter. I'm equally comfortable diving into code as I am thinking about the design and user experience behind it.
+            </p>
+            <p>
+              Currently serving as <strong>Design Lead at MuLearn</strong>, I bridge the gap between technical execution and visual communication — organizing activities, guiding peers, and contributing to my college's tech culture through IEEE, ISTE, and IEDC.
+            </p>
+            <p>
+              I believe in learning by building. Whether it's a hackathon at 2am or a side project that solves a problem I personally face, I show up with curiosity and commitment.
+            </p>
+            <div class="about-interests">
+              <span class="interest-tag">Web Development</span>
+              <span class="interest-tag">Game Development</span>
+              <span class="interest-tag">AI Applications</span>
+              <span class="interest-tag">UI/UX Design</span>
+              <span class="interest-tag">Open Source</span>
+            </div>
+          </div>
+          <div class="about-stats reveal-right">
+            <div class="stat-card">
+              <div class="stat-number">8.53</div>
+              <div class="stat-label">Current CGPA</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Hackathons</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">2+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Communities</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section id="education" class="section-alt" aria-labelledby="edu-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">02 / Education</div>
+        <h2 id="edu-heading" class="section-title reveal-up">Academic Journey</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">2024 – 2028</div>
+              <h3>B.Tech in Information Technology</h3>
+              <p class="timeline-institution">Government Engineering College Idukki, Painavu</p>
+              <div class="timeline-cgpa">
+                <span>CGPA</span>
+                <strong>8.53 / 10</strong>
+              </div>
+              <ul class="timeline-highlights">
+                <li>Core subjects: Data Structures &amp; Algorithms, Computer Networks</li>
+                <li>Active member of IEEE, ISTE, IEDC, and MuLearn campus chapters</li>
+                <li>Design Lead — MuLearn college chapter</li>
+                <li>Represented college in multiple national-level hackathons</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal-up" style="--delay:0.1s">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Prior to 2024</div>
+              <h3>Higher Secondary Education (Class XII)</h3>
+              <p class="timeline-institution">Kerala State Board</p>
+              <ul class="timeline-highlights">
+                <li>Science stream with Computer Science</li>
+                <li>Foundation in programming and logical thinking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">03 / Skills</div>
+        <h2 id="skills-heading" class="section-title reveal-up">Technical Arsenal</h2>
+        <div class="skills-grid">
+
+          <div class="skills-category reveal-up">
+            <div class="skills-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Programming Languages</h3>
+            <div class="skill-pills">
+              <div class="skill-pill">
+                <span class="skill-name">Python</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-name">C</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category reveal-up" style="--delay:0.1s">
+            <div class="skills-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Web & App Development</h3>
+            <div class="skill-pills">
+              <div class="skill-pill">
+                <span class="skill-name">HTML / CSS / JS</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-name">Thunkable (No-code)</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category reveal-up" style="--delay:0.2s">
+            <div class="skills-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3>Tools & Technologies</h3>
+            <div class="skill-pills">
+              <div class="skill-pill">
+                <span class="skill-name">Git &amp; GitHub</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-name">AI Tools (Claude AI)</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category reveal-up" style="--delay:0.3s">
+            <div class="skills-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Soft Skills</h3>
+            <div class="soft-skills">
+              <span class="soft-tag">Leadership</span>
+              <span class="soft-tag">Design Thinking</span>
+              <span class="soft-tag">Team Collaboration</span>
+              <span class="soft-tag">Problem Solving</span>
+              <span class="soft-tag">Communication</span>
+              <span class="soft-tag">Adaptability</span>
+            </div>
+          </div>
+
+          <div class="skills-category reveal-up" style="--delay:0.4s">
+            <div class="skills-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Core CS Subjects</h3>
+            <div class="soft-skills">
+              <span class="soft-tag">Data Structures &amp; Algorithms</span>
+              <span class="soft-tag">Computer Networks</span>
+              <span class="soft-tag">OOP Concepts</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="section-alt" aria-labelledby="projects-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">04 / Projects</div>
+        <h2 id="projects-heading" class="section-title reveal-up">Things I've Built</h2>
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal-up">
+            <div class="project-header">
+              <div class="project-number">01</div>
+              <div class="project-links">
+                <a href="https://github.com/Adithya2788/focus-bubble" target="_blank" rel="noopener noreferrer" aria-label="Focus Bubble on GitHub" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Focus Bubble</h3>
+            <p class="project-subtitle">AI-Powered Study Companion</p>
+            <p class="project-desc">
+              A smart productivity web application that acts as a "digital guardian" during study sessions. Uses device sensors — microphone, camera, and ambient light — to detect environmental interruptions in real time and help users maintain deep focus.
+            </p>
+            <div class="project-highlights">
+              <span>📡 Device Sensor Integration</span>
+              <span>🤖 AI-Augmented Development</span>
+              <span>🎯 Distraction Detection Engine</span>
+            </div>
+            <div class="project-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Web APIs</span>
+              <span class="tech-tag">Claude AI</span>
+              <span class="tech-tag">HTML/CSS</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal-up" style="--delay:0.15s">
+            <div class="project-header">
+              <div class="project-number">02</div>
+              <div class="project-links">
+                <a href="https://github.com/fms848656-art/useless-project-AI-dress-detecting" target="_blank" rel="noopener noreferrer" aria-label="AI Dress Detecting on GitHub" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">AI Dress Detector</h3>
+            <p class="project-subtitle">Computer Vision Experiment · Useless Projects 2.0</p>
+            <p class="project-desc">
+              A playful yet technically exploratory project submitted to TinkerHub's "Useless Projects 2.0" hackathon. Applies computer vision principles to identify clothing attributes from images — a creative exercise in AI integration and rapid prototyping under hackathon constraints.
+            </p>
+            <div class="project-highlights">
+              <span>🎨 Computer Vision</span>
+              <span>⚡ Rapid Prototyping</span>
+              <span>🏆 Hackathon Project</span>
+            </div>
+            <div class="project-tags">
+              <span class="tech-tag">AI/ML</span>
+              <span class="tech-tag">Computer Vision</span>
+              <span class="tech-tag">Python</span>
+            </div>
+          </article>
+
+          <!-- Project 3 — Placeholder -->
+          <article class="project-card project-card-upcoming reveal-up" style="--delay:0.3s">
+            <div class="project-header">
+              <div class="project-number">03</div>
+            </div>
+            <h3 class="project-title">Next Project</h3>
+            <p class="project-subtitle">In Progress · Coming Soon</p>
+            <p class="project-desc">
+              Currently working on a new project exploring game development mechanics and interactive experiences. Details coming soon.
+            </p>
+            <div class="project-tags">
+              <span class="tech-tag upcoming-tag">In Development</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section id="experience" aria-labelledby="exp-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">05 / Experience</div>
+        <h2 id="exp-heading" class="section-title reveal-up">Roles & Contributions</h2>
+        <div class="exp-grid">
+
+          <div class="exp-card reveal-up">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="exp-content">
+              <div class="exp-period">2024 – Present</div>
+              <h3>Design Lead</h3>
+              <p class="exp-org">MuLearn · College Chapter</p>
+              <p>Leading design initiatives and creative direction for the MuLearn campus chapter. Organizing technical activities, workshops, and peer-learning sessions while mentoring junior members on design and development fundamentals.</p>
+            </div>
+          </div>
+
+          <div class="exp-card reveal-up" style="--delay:0.1s">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="exp-content">
+              <div class="exp-period">2024 – Present</div>
+              <h3>Student Member</h3>
+              <p class="exp-org">IEEE · GEC Idukki Chapter</p>
+              <p>Active member of the IEEE student chapter, participating in technical events including the IExTreme hackathon. Engaging with the global engineering community and staying current with emerging technologies.</p>
+            </div>
+          </div>
+
+          <div class="exp-card reveal-up" style="--delay:0.2s">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+            </div>
+            <div class="exp-content">
+              <div class="exp-period">2024 – Present</div>
+              <h3>Member</h3>
+              <p class="exp-org">IEDC & ISTE · GEC Idukki</p>
+              <p>Participating in entrepreneurship development activities through IEDC and technical education initiatives through ISTE, broadening exposure to startup culture and engineering best practices.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS SECTION ===== -->
+    <section id="certifications" class="section-alt" aria-labelledby="cert-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">06 / Certifications</div>
+        <h2 id="cert-heading" class="section-title reveal-up">Credentials</h2>
+        <div class="certs-grid">
+          <div class="cert-card reveal-up">
+            <div class="cert-logo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-info">
+              <h3>NASSCOM Digital 101</h3>
+              <p class="cert-issuer">NASSCOM Foundation</p>
+              <p class="cert-desc">Foundational certification covering digital literacy, technology fundamentals, and the essentials of the modern digital economy.</p>
+            </div>
+            <div class="cert-badge">Certified</div>
+          </div>
+          <!-- Placeholder for future certs -->
+          <div class="cert-card cert-placeholder reveal-up" style="--delay:0.15s">
+            <div class="cert-logo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+            <div class="cert-info">
+              <h3>More Coming Soon</h3>
+              <p class="cert-issuer">Actively pursuing certifications in Web Development, Python, and Cloud Computing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS SECTION ===== -->
+    <section id="achievements" aria-labelledby="ach-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">07 / Achievements</div>
+        <h2 id="ach-heading" class="section-title reveal-up">Milestones & Activities</h2>
+        <div class="ach-grid">
+
+          <div class="ach-card reveal-up">
+            <div class="ach-icon">🚀</div>
+            <h3>NASA Space Apps Challenge</h3>
+            <p class="ach-meta">NASA · Participated × 2</p>
+            <p>Competed in the world's largest global hackathon, tackling real NASA challenges with interdisciplinary teams. Two consecutive participations demonstrate consistent commitment to ambitious problem-solving.</p>
+          </div>
+
+          <div class="ach-card reveal-up" style="--delay:0.1s">
+            <div class="ach-icon">⚡</div>
+            <h3>TinkerHack Hackathon</h3>
+            <p class="ach-meta">TinkerHub · Participant</p>
+            <p>Competed in TinkerHub's flagship hackathon, collaborating with developers and designers to prototype innovative solutions under tight time constraints.</p>
+          </div>
+
+          <div class="ach-card reveal-up" style="--delay:0.2s">
+            <div class="ach-icon">🔬</div>
+            <h3>IExTreme Hackathon</h3>
+            <p class="ach-meta">IEEE · Participant</p>
+            <p>Participated in the prestigious IExTreme event organized by IEEE, engaging with cutting-edge engineering challenges alongside fellow student innovators.</p>
+          </div>
+
+          <div class="ach-card reveal-up" style="--delay:0.3s">
+            <div class="ach-icon">🎭</div>
+            <h3>Useless Projects 2.0</h3>
+            <p class="ach-meta">TinkerHub · Participant</p>
+            <p>Submitted the AI Dress Detector project to this creative hackathon celebrating unconventional ideas — a testament to thinking laterally and executing fast.</p>
+          </div>
+
+          <div class="ach-card reveal-up" style="--delay:0.4s">
+            <div class="ach-icon">🎖️</div>
+            <h3>NASSCOM Digital 101</h3>
+            <p class="ach-meta">NASSCOM Foundation · Certified</p>
+            <p>Earned industry-recognized certification from NASSCOM, validating foundational digital skills and technology awareness.</p>
+          </div>
+
+          <div class="ach-card reveal-up" style="--delay:0.5s">
+            <div class="ach-icon">🎨</div>
+            <h3>Design Lead, MuLearn</h3>
+            <p class="ach-meta">MuLearn · Leadership Role</p>
+            <p>Selected as Design Lead for the MuLearn campus chapter — recognized for design sensibility and leadership capability among peers.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section-alt" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="section-label reveal-up">08 / Contact</div>
+        <h2 id="contact-heading" class="section-title reveal-up">Let's Build Something</h2>
+        <p class="contact-lead reveal-up">
+          I'm actively looking for internship opportunities in web development, AI applications, or related technology domains. If you're working on something interesting or have a role that fits, I'd love to hear from you.
+        </p>
+        <div class="contact-grid">
+          <div class="contact-info reveal-up">
+            <a href="mailto:adithyaambali17560@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">adithyaambali17560@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/adithya-a-656b54306/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-value">adithya-a-656b54306</span>
+              </div>
+            </a>
+            <a href="https://github.com/Adithya2788" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-value">Adithya2788</span>
+              </div>
+            </a>
+            <a href="tel:+918921633152" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.55a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+91 89216 33152</span>
+              </div>
+            </a>
+          </div>
+
+          <form class="contact-form reveal-up" id="contactForm" style="--delay:0.2s" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-note">* This form is a UI demo. Please email directly for guaranteed response.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Adithya A.</span>
+          <p>B.Tech IT Student · GEC Idukki<br/>Design Lead · MuLearn</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/adithya-a-656b54306/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/Adithya2788" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="mailto:adithyaambali17560@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Adithya A. Crafted with curiosity &amp; care.</p>
+        <p>Open to Internships · Kerala, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
